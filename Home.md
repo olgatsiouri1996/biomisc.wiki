@@ -14,7 +14,7 @@ I recommend creating aliases for the python scripts. To do this:
 3. close the file with Ctrl + X and type: `source ~/.bash_aliases`  
 
 Finally type `my_favorite_script -h` to see how it works (when it asks for an aminoacid chain or aminoacid type, just type a letter).  
-If you want to run those scripts as a part of a  bash pipeline you can run the bash script interactively for example:   `bash -i pipeline.sh`  
+If you want to run those scripts as a part of a  bash pipeline you can run the bash script interactively for example:     `bash -i pipeline.sh`  
 # **Contributors**  
 the `select_longest_isoform.py` script was re-writen from [bioinformatics.stackexchange](https://bioinformatics.stackexchange.com/questions/6705/how-can-i-extract-the-longest-n-isoforms-per-gene-from-a-fasta-file) and `extract_seqs_from_fasta.py` was retrieve without changes from [biostars](https://www.biostars.org/p/1709/)
 
