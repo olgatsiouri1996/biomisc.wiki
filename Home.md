@@ -1,0 +1,23 @@
+# **biomisc**  
+collection of miscellaneous command line bioinformatic scripts  
+# **Depedences**  
+1. python3  
+2. anaconda/miniconda
+3. argparse: `pip3 install argparse`
+4. biopython: `conda install biopython`  
+5. pandas: `conda install -c anaconda pandas`  
+
+# **Example usage**  
+I recommend creating aliases for the python scripts. To do this:  
+1. Open the bash_aliases file: `nano ~/.bash_aliases`  
+2. Type `alias my_favorite_script='python3 /path/to/my_favorite_script.py'`  
+3. close the file with Ctrl + X and type: `source ~/.bash_aliases`  
+
+Finally type `my_favorite_script -h` to see how it works.  
+If you want to run those scripts as a part of a  bash pipeline you can run the bash script interactively for example:  
+`bash -i pipeline.sh`  
+# **Contributors**  
+the `select_longest_isoform.py` script was re-writen from [bioinformatics.stackexchange](https://bioinformatics.stackexchange.com/questions/6705/how-can-i-extract-the-longest-n-isoforms-per-gene-from-a-fasta-file) and `extract_seqs_from_fasta.py` was retrieve without changes from [biostars](https://www.biostars.org/p/1709/)
+
+
+
