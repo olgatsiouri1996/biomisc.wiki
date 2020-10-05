@@ -8,7 +8,7 @@ collection of miscellaneous command line bioinformatic scripts
 5. pandas: `conda install -c anaconda pandas`  
 
 # **Example usage**  
-I recommend creating aliases for the python scripts. To do this:  
+I recommend creating aliases for python scripts. To do this:  
 1. Open the bash_aliases file: `nano ~/.bash_aliases`  
 2. Type `alias my_favorite_script='python3 /path/to/my_favorite_script.py'`  
 3. close the file with Ctrl + X and type: `source ~/.bash_aliases`  
