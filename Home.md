@@ -1,7 +1,7 @@
 # **biomisc**  
 collection of miscellaneous command line bioinformatic scripts  
 # **Depedences**  
-1. python3  
+1. python3.8
 2. anaconda/miniconda
 3. argparse: `pip3 install argparse`
 4. biopython: `conda install biopython`  
