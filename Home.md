@@ -6,7 +6,8 @@ collection of miscellaneous command line bioinformatic scripts
 3. argparse: `pip3 install argparse`
 4. biopython: `conda install biopython`  
 5. pandas: `conda install -c anaconda pandas`  
-
+6. Matplotlib `conda install -c conda-forge matplotlib` (for jaccard_calculator.py)  
+7. Matplotlib venn `conda install -c conda-forge matplotlib-venn` (for jaccard_calculator.py)
 # **Example usage**  
 I recommend creating aliases for python scripts. To do this:  
 1. Open the bash_aliases file: `nano ~/.bash_aliases`  
