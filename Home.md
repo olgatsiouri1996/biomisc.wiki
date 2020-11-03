@@ -6,10 +6,11 @@ collection of miscellaneous command line bioinformatic scripts
 3. argparse: `pip3 install argparse`
 4. biopython: `conda install biopython`  
 5. pandas: `conda install -c anaconda pandas`  
-6. Matplotlib `conda install -c conda-forge matplotlib` (for jaccard_calculator.py)  
-7. Matplotlib venn `conda install -c conda-forge matplotlib-venn` (for jaccard_calculator.py)  
+6. Matplotlib `conda install -c conda-forge matplotlib` (for `jaccard_calculator.py`)  
+7. Matplotlib venn `conda install -c conda-forge matplotlib-venn` (for `jaccard_calculator.py`)  
 
-For fasta_to_header.jl and fasta_collect_putative_effectome, [Julia 1.5.2](https://julialang.org/) and Julia package [FASTX](https://juliahub.com/ui/Packages/FASTX/ZwJmk/1.1.3) are required
+For `fasta_to_header.jl` and `fasta_collect_putative_effectome`, [Julia 1.5.2](https://julialang.org/) and Julia package [FASTX](https://juliahub.com/ui/Packages/FASTX/ZwJmk/1.1.3) are required  
+For `print_or_remove_lines_by_pattern.R` R 3.6.3 or later and the R packages [glue](https://cran.r-project.org/web/packages/glue/index.html) and [stringr](https://cran.r-project.org/web/packages/stringr/index.html)
 # **Example usage**  
 I recommend creating aliases for python scripts. To do this:  
 1. Open the bash_aliases file: `nano ~/.bash_aliases`  
