@@ -8,7 +8,7 @@ collection of miscellaneous command line bioinformatic scripts
 5. pandas: `conda install -c anaconda pandas`  
 6. Matplotlib `conda install -c conda-forge matplotlib` (for `jaccard_calculator.py`)  
 7. Matplotlib venn `conda install -c conda-forge matplotlib-venn` (for `jaccard_calculator.py`)
-8. XSSP `conda install -c ostrokach-forge xssp` (for the `secondary_structure` scripts in `pdb_corner`)
+8. xssp `conda install -c ostrokach-forge xssp` (for the `secondary_structure` scripts in `pdb_corner`)
 
 For `fasta_to_header.jl`, `fasta_collect_putative_effectome` and `pdb_chain_to_fasta.jl` [Julia 1.5.2](https://julialang.org/) and Julia packages   [FASTX](https://juliahub.com/ui/Packages/FASTX/ZwJmk/1.1.3) and  [BioSequences](https://juliahub.com/docs/BioSequences/i7zyu/2.0.5/) are required  
 For `print_or_remove_lines_by_pattern.R` R 3.6.3 or later and the R packages [glue](https://cran.r-project.org/web/packages/glue/index.html) and [stringr](https://cran.r-project.org/web/packages/stringr/index.html) 
