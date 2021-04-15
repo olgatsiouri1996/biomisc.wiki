@@ -24,7 +24,7 @@ I recommend creating aliases for python scripts. To do this:
 Finally type `my_favorite_script -h` to see how it works (when it asks for an aminoacid chain or aminoacid type, just type a letter).  
 If you want to run those scripts as a part of a  bash pipeline you can run the bash script interactively for example:     `bash -i pipeline.sh`  
 # **Contributors**  
-the `select_longest_isoform.py` script was re-writen from [bioinformatics.stackexchange](https://bioinformatics.stackexchange.com/questions/6705/how-can-i-extract-the-longest-n-isoforms-per-gene-from-a-fasta-file) and `extract_seqs_from_fasta.py` was retrieved without changes from [biostars](https://www.biostars.org/p/1709/). The `jaccard_calculator.py` was inspired by [sourmash](https://sourmash.readthedocs.io/en/latest/kmers-and-minhash.html)
+the `select_longest_isoform.py` script was re-writen from [bioinformatics.stackexchange](https://bioinformatics.stackexchange.com/questions/6705/how-can-i-extract-the-longest-n-isoforms-per-gene-from-a-fasta-file) and `extract_seqs_from_fasta.py` was retrieved without changes from [biostars](https://www.biostars.org/p/1709/). The `jaccard_calculator.py` was inspired by [sourmash](https://sourmash.readthedocs.io/en/latest/kmers-and-minhash.html) and `fasta_to_genbank.py` by [convert-fasta-to-genbank](https://stackoverflow.com/questions/30181545/convert-fasta-to-genbank)
 
 
 
