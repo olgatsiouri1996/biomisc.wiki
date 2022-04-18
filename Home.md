@@ -13,6 +13,7 @@ collection of miscellaneous command line bioinformatic scripts
 10. dnachisel `pip install dnachisel`
 11. more-itertools `pip3 install more-itertools` 
 12. COG-translator `pip3 install COG-translator`
+13. pyfaidx `pip3 install pyfaidx` for `trim_fasta_by_coords.py` & `trim_protein_by_coords.py`
 For `fasta_to_header.jl`, `fasta_collect_putative_effectome.jl` and jl scripts on  `pdb_corner` folder [Julia 1.5.2](https://julialang.org/) and Julia packages   [FASTX](https://juliahub.com/ui/Packages/FASTX/ZwJmk/1.1.3), [BioSequences](https://juliahub.com/docs/BioSequences/i7zyu/2.0.5/) and [BioStructures](https://juliahub.com/docs/BioStructures/l62VN/0.11.6/) are required  
 For `print_or_remove_lines_by_pattern.R` R 3.6.3 or later and the R packages [glue](https://cran.r-project.org/web/packages/glue/index.html) and [stringr](https://cran.r-project.org/web/packages/stringr/index.html) 
 # **Example usage**  
